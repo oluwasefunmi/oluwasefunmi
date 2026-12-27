@@ -12,6 +12,16 @@ I bring more than 17 years of science and physics education experience to interd
 
 I am developing an independent research and innovation portfolio, with a particular interest in making complex scientific and technological ideas accessible to diverse communities. My current learning interests include AI literacy, public perceptions of artificial intelligence, human–AI interaction and responsible technology.
 
+## Practical AI experience
+
+Through Alignerr, I have contributed to AI evaluation and model training support, including:
+
+- Scientific reasoning assessment and fact-checking
+- Data annotation and response ranking
+- Review of AI-generated responses for scientific accuracy, logical consistency and reliability
+
+I also apply AI-assisted workflows to educational content development, research planning and digital product prototyping. This practical experience complements my developing research interest in digital minds; it does not constitute completed research on AI consciousness or moral status. Confidential project materials and client-specific details are not shared here.
+
 ## Research and scholarly outputs
 
 [Research portfolio index](research/README.md) · [EPIC research documentation](research/epic-model/README.md) · [Digital Minds research and learning plan](research/digital-minds/README.md)
