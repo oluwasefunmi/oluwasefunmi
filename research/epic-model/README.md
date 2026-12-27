@@ -6,7 +6,20 @@ EPIC (Equity, Pedagogy, Inquiry and Community) is a proposed conceptual framewor
 
 The four mutually reinforcing dimensions are intended to support accessible, culturally responsive and conceptually rigorous STEM learning.
 
-## Scholarly record
+## Revised conceptual framework — working paper
+
+**[Download the revised EPIC working paper (PDF)](EPIC_Model_Revised_Conceptual_Framework.pdf)**
+
+- **Title:** The EPIC Model: A Proposed Conceptual Framework for Inclusive Physics and STEM Education
+- **Author:** Oluwasefunmi Igbekele Oluyede
+- **Date:** 27 December 2026
+- **Status:** Independent conceptual working paper; not peer reviewed or empirically validated.
+
+This revised paper includes a conceptual model diagram, proposed teaching and assessment approaches, an illustrative TENG learning activity, selected references, limitations and a possible future doctoral research pathway. It does not claim current doctoral enrolment or report completed experimental or learner-outcome data.
+
+The working paper is distinct from the archived conference poster. The Zenodo DOI and poster licence identify the poster only and do not automatically extend to this separate paper. Earlier planning drafts are retained privately.
+
+## Scholarly record — conference poster
 
 | Field | Details |
 | --- | --- |
@@ -40,6 +53,6 @@ Future empirical work would require an appropriate study design, relevant instit
 
 Copyright © 2026 Oluwasefunmi Igbekele Oluyede. The linked conference poster is licensed under CC BY-NC-ND 4.0 as specified in the Zenodo record. That licence applies to the archived poster; no additional licence is granted by this index. Third-party cited works remain subject to their respective rights and licences.
 
-For formal citation, use the bibliographic information supplied by the Zenodo record.
+For citation of the conference poster, use the bibliographic information supplied by the Zenodo record. The revised working paper should be identified separately by its author, title, date and GitHub link.
 
 [Return to research index](../README.md)
