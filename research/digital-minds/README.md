@@ -10,7 +10,7 @@ A proposed research direction is **AI Literacy Beyond Intelligence: Developing P
 
 ## Relevant practical AI experience
 
-My work on AI projects through Alignerr has involved scientific reasoning assessment, data annotation, fact-checking, response ranking and model training support. These activities have developed my experience in evaluating the accuracy, logical consistency and reliability of AI-generated responses. I also use AI-assisted workflows in educational content development, research planning and digital prototyping.
+Since 2025, my intermittent, project-based AI work through Alignerr has involved scientific reasoning assessment, data annotation, fact-checking, response ranking and model training support. These activities have developed my experience in evaluating the accuracy, logical consistency and reliability of AI-generated responses. I also use AI-assisted workflows in educational content development, research planning and digital prototyping.
 
 These experiences motivate my interest in the distinction between apparent reasoning and understanding. They are professional AI evaluation experience, not evidence of consciousness or completed specialist research on digital minds. No confidential project materials or client-specific details are reproduced here.
 
