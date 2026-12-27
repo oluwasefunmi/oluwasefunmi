@@ -14,7 +14,7 @@ I am developing an independent research and innovation portfolio, with a particu
 
 ## Practical AI experience
 
-Through Alignerr, I have contributed to AI evaluation and model training support, including:
+Since 2025, I have contributed to AI evaluation and model training support through Alignerr on an intermittent, project-based basis as assignments become available, including:
 
 - Scientific reasoning assessment and fact-checking
 - Data annotation and response ranking
