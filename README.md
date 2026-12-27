@@ -1,6 +1,6 @@
 # Oluwasefunmi Igbekele Oluyede
 
-**Independent Researcher · Physics Educator · Educational Technology Developer**
+**Independent Researcher · Physics & STEM Educator · Educational Technology Developer**
 
 MSc Science Education | QTS (England) | MInstP | Founder, [Ten Plus One Ltd](https://github.com/Ten-Plus-One-Ltd)
 
