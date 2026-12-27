@@ -1,6 +1,6 @@
 # Oluwasefunmi Igbekele Oluyede
 
-**Independent Researcher · STEM Educator(Physics Specialist) · Educational Technology Developer**
+**Independent Researcher · STEM Educator (Physics Specialist) · Educational Technology Developer**
 
 MSc Science Education | QTS (England) | MInstP | Founder, [Ten Plus One Ltd](https://github.com/Ten-Plus-One-Ltd)
 
@@ -13,6 +13,8 @@ I bring more than 17 years of science and physics education experience to interd
 I am developing an independent research and innovation portfolio, with a particular interest in making complex scientific and technological ideas accessible to diverse communities. My current learning interests include AI literacy, public perceptions of artificial intelligence, human–AI interaction and responsible technology.
 
 ## Research and scholarly outputs
+
+[Research portfolio index](research/README.md) · [EPIC research documentation](research/epic-model/README.md) · [Digital Minds research and learning plan](research/digital-minds/README.md)
 
 ### EPIC: An Inclusive Inquiry Framework for TENG Learning
 
